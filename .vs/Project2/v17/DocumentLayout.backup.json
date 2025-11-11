@@ -1,0 +1,372 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\animals\\creature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\animals\\creature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\animals\\herbivore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\animals\\herbivore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\animals\\predator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\animals\\predator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\actions\\abstracts\\iinitaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\actions\\abstracts\\iinitaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\simulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\simulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\actions\\abstracts\\iturnaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\actions\\abstracts\\iturnaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\actions\\nextturnaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\actions\\nextturnaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\actions\\addchosenentityaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\actions\\addchosenentityaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\actions\\generateentitiesaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\actions\\generateentitiesaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\actions\\nextstepaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\actions\\nextstepaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\interfaces\\iinit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:interfaces\\iinit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\actions\\abstracts\\iaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\actions\\abstracts\\iaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\interfaces\\iturn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:interfaces\\iturn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\notmoving\\grass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\notmoving\\grass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\interfaces\\iharmful.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:interfaces\\iharmful.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\functions\\rendering.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\functions\\rendering.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\notmoving\\rock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\notmoving\\rock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|c:\\users\\user\\desktop\\dotnet\\project2\\classes\\notmoving\\tree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E91246-A08E-42BF-8C5F-EC25EBD654EF}|Project2.csproj|solutionrelative:classes\\notmoving\\tree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvxAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:22:57.724Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddChosenEntityAction.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Actions\\AddChosenEntityAction.cs",
+              "RelativeDocumentMoniker": "classes\\Actions\\AddChosenEntityAction.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Actions\\AddChosenEntityAction.cs",
+              "RelativeToolTip": "classes\\Actions\\AddChosenEntityAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:03:24.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NextTurnAction.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Actions\\NextTurnAction.cs",
+              "RelativeDocumentMoniker": "classes\\Actions\\NextTurnAction.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Actions\\NextTurnAction.cs",
+              "RelativeToolTip": "classes\\Actions\\NextTurnAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T20:13:09.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Creature.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\animals\\Creature.cs",
+              "RelativeDocumentMoniker": "classes\\animals\\Creature.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\animals\\Creature.cs*",
+              "RelativeToolTip": "classes\\animals\\Creature.cs*",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAnwCwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:31:10.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Map.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Map.cs",
+              "RelativeDocumentMoniker": "classes\\Map.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Map.cs",
+              "RelativeToolTip": "classes\\Map.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAApwFAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T19:12:29.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IInitAction.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Actions\\Abstracts\\IInitAction.cs",
+              "RelativeDocumentMoniker": "classes\\Actions\\Abstracts\\IInitAction.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Actions\\Abstracts\\IInitAction.cs",
+              "RelativeToolTip": "classes\\Actions\\Abstracts\\IInitAction.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:31:45.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Herbivore.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\animals\\Herbivore.cs",
+              "RelativeDocumentMoniker": "classes\\animals\\Herbivore.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\animals\\Herbivore.cs",
+              "RelativeToolTip": "classes\\animals\\Herbivore.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwBgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:31:26.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Predator.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\animals\\Predator.cs",
+              "RelativeDocumentMoniker": "classes\\animals\\Predator.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\animals\\Predator.cs",
+              "RelativeToolTip": "classes\\animals\\Predator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:31:35.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Simulation.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Simulation.cs",
+              "RelativeDocumentMoniker": "classes\\Simulation.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Simulation.cs",
+              "RelativeToolTip": "classes\\Simulation.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAADwvzsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T19:16:47.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ITurnAction.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Actions\\Abstracts\\ITurnAction.cs",
+              "RelativeDocumentMoniker": "classes\\Actions\\Abstracts\\ITurnAction.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Actions\\Abstracts\\ITurnAction.cs",
+              "RelativeToolTip": "classes\\Actions\\Abstracts\\ITurnAction.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswBQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T20:10:23.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GenerateEntitiesAction.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Actions\\GenerateEntitiesAction.cs",
+              "RelativeDocumentMoniker": "classes\\Actions\\GenerateEntitiesAction.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Actions\\GenerateEntitiesAction.cs",
+              "RelativeToolTip": "classes\\Actions\\GenerateEntitiesAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:33:22.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NextStepAction.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Actions\\NextStepAction.cs",
+              "RelativeDocumentMoniker": "classes\\Actions\\NextStepAction.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Actions\\NextStepAction.cs",
+              "RelativeToolTip": "classes\\Actions\\NextStepAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:00:18.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IInit.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\Interfaces\\IInit.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IInit.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\Interfaces\\IInit.cs",
+              "RelativeToolTip": "Interfaces\\IInit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T18:53:54.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IAction.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Actions\\Abstracts\\IAction.cs",
+              "RelativeDocumentMoniker": "classes\\Actions\\Abstracts\\IAction.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Actions\\Abstracts\\IAction.cs",
+              "RelativeToolTip": "classes\\Actions\\Abstracts\\IAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T18:34:07.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ITurn.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\Interfaces\\ITurn.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ITurn.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\Interfaces\\ITurn.cs",
+              "RelativeToolTip": "Interfaces\\ITurn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T18:54:12.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Entity.cs",
+              "RelativeDocumentMoniker": "classes\\Entity.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\Entity.cs",
+              "RelativeToolTip": "classes\\Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T19:12:20.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Grass.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\notMoving\\Grass.cs",
+              "RelativeDocumentMoniker": "classes\\notMoving\\Grass.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\notMoving\\Grass.cs",
+              "RelativeToolTip": "classes\\notMoving\\Grass.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T17:38:55.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Rendering.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\functions\\Rendering.cs",
+              "RelativeDocumentMoniker": "classes\\functions\\Rendering.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\functions\\Rendering.cs",
+              "RelativeToolTip": "classes\\functions\\Rendering.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAzwBsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T17:18:47.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IHarmful.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\Interfaces\\IHarmful.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IHarmful.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\Interfaces\\IHarmful.cs",
+              "RelativeToolTip": "Interfaces\\IHarmful.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T18:27:47.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Tree.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\notMoving\\Tree.cs",
+              "RelativeDocumentMoniker": "classes\\notMoving\\Tree.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\notMoving\\Tree.cs",
+              "RelativeToolTip": "classes\\notMoving\\Tree.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:26:51.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Rock.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\notMoving\\Rock.cs",
+              "RelativeDocumentMoniker": "classes\\notMoving\\Rock.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\dotnet\\Project2\\classes\\notMoving\\Rock.cs",
+              "RelativeToolTip": "classes\\notMoving\\Rock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:26:52.358Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
